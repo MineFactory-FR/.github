@@ -21,6 +21,7 @@ Minefactory is a multiplayer voxel automation Skyblock running directly in deskt
 - **Community Discord**: [https://discord.gg/CSyzd2wRBZ](https://discord.gg/CSyzd2wRBZ)
 - **LGPL-3.0 Corresponding Source**: [MineFactory-FR/horizon-web-patches](https://github.com/MineFactory-FR/horizon-web-patches)
 
-### Contact & Security
-- General / Press / Creators: `contact@minefactory.fr` · `press@minefactory.fr`
+### Contact & Community
+- Community & Creators: `community@minefactory.fr` · `contact@minefactory.fr`
+- Studio & Player Support: `studio@minefactory.fr` · `support@minefactory.fr`
 - Security disclosures: `security@minefactory.fr` ([security.txt](https://minefactory.fr/.well-known/security.txt))
